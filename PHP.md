@@ -14,7 +14,7 @@ $pouet = fn($a, $b) => {
 	return $a + $b;
 };
 
-// Fonction fléchée sans corps (one-liner)
+// Fonction fléchée sans corps
 $pouet = fn($a, $b) => $a + $b;
 ```
 
