@@ -17,7 +17,7 @@ const somme = (a, b) => a + b;
 
 ## Emplacement des variables
 
-Toutes les variables que vous crééz sont stockées dans l'object `window` (non ce n'est pas un easter-egg).
+Toutes les variables que vous crééz sont stockées dans l'object `window` (non Timothée ce n'est pas un easter-egg).
 
 ```js
 const pouet = "pouet";
