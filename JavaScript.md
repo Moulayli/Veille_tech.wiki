@@ -49,8 +49,15 @@ const pouet = (a, b) => a + b;
 
 `document.getElementById()`,  
 `document.getElementsByClassName()` et  
-`document.getElementsByTagName()` sont dépassés, not gonna lie.    
-Maintenant on utilise `document.querySelector()` et `document.querySelectorAll()` pour sélectionner un et plusieurs éléments du DOM.  
-Toutefois un easter-egg existe, Timothée.  
+`document.getElementsByTagName()` sont dépassés, not gonna lie.  
 
-Si
+Aujourd'hui on utilise `document.querySelector()` et `document.querySelectorAll()` pour sélectionner un et plusieurs éléments du DOM.  
+
+Toutefois un easter-egg existe, Timothée.  
+J'ai une `<div>` avec l'ID "pouet". Si j'inclus un script à la fin du `<body>`, ou dans le `<head>` en `defer` ou en `type="module"`, et que j'écris dedans :
+
+```js
+console.log(pouet);
+```
+
+je
