@@ -61,3 +61,10 @@ console.log(pouet);
 ```
 
 je récupérerai l'élément que j'ai créé plus haut. Weird.
+
+## Template strings
+
+Similaires aux strings basiques, juste plus courts.
+
+```js
+```
