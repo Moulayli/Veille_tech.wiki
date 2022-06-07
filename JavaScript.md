@@ -54,7 +54,7 @@ const pouet = (a, b) => a + b;
 Aujourd'hui on utilise `document.querySelector()` et `document.querySelectorAll()` pour sélectionner un et plusieurs éléments du DOM.  
 
 Toutefois il est possible de hacker la matrice, Timothée.  
-J'ai une `<div>` avec l'ID "pouet". Si j'inclus un script à la fin du `<body>`, ou dans le `<head>` en `defer` ou en `type="module"`, et que j'écris dedans
+J'ai une `<div>` avec l'ID "pouet". Si j'inclus un script qui se lance après que le DOM soit chargé, et que j'écris dedans
 
 ```js
 console.log(pouet);
