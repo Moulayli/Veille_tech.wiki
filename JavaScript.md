@@ -1,6 +1,6 @@
 ## Documenter une fonction
 
-Il existe un standard de documentation pour les fonctions JavaScript, [JSDoc](https://jsdoc.app/).  
+Il existe un standard de documentation pour les fonctions JavaScript : [JSDoc](https://jsdoc.app/).  
 Il se présente sous la forme d'un commentaire multiligne où vous mettez des tags qui donnent des infos sur la fonction.
 
 ```js
