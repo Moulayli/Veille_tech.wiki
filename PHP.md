@@ -20,7 +20,8 @@ $pouet = fn($a, $b) => $a + $b;
 
 ## Template strings
 
-Similaires aux strings basiques, juste plus courts.
+Similaires aux strings basiques, juste plus courts.  
+Attention, la syntaxe est un peu différente de celle des template strings de JavaScript.
 
 ```php
 $michel = "Michel";
