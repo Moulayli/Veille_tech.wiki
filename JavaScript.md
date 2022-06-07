@@ -1,6 +1,23 @@
+## Documenter une fonction
+
+Il existe un standard de documentation pour les fonctions JavaScript, [JSDoc](https://jsdoc.app/).  
+Il se présente sous la forme d'un commentaire multiligne où vous mettez des tags qui donnent des infos sur la fonction.
+
+```js
+/**
+ * Retourne la somme de a + b.
+ * 
+ * @param {number} a - Premier nombre
+ * @param {number} b - Deuxième nombre
+ * 
+ * @returns {number}
+ */
+const somme = (a, b) => a + b;
+```
+
 ## Emplacement des variables
 
-Toutes les variables que vous crééz sont stockées dans l'object `window`.
+Toutes les variables que vous crééz sont stockées dans l'object `window` (non ce n'est pas un easter-egg).
 
 ```js
 const pouet = "pouet";
