@@ -67,4 +67,11 @@ je récupérerai l'élément que j'ai créé plus haut. Weird.
 Similaires aux strings basiques, juste plus courts.
 
 ```js
+const michel = "Michel";
+
+// String basique
+const string = "Hello " + $michel;
+
+// Template string
+const string = "Hello ${michel}";
 ```
