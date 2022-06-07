@@ -44,3 +44,11 @@ const pouet = (a, b) => {
 // Fonction fléchée sans corps
 const pouet = (a, b) => a + b;
 ```
+
+## Sélection du DOM
+
+`document.getElementById()`, `document.getElementsByClassName()` et`document.getElementsByTagName()` sont dépassés, not gonna lie.  
+Maintenant on utilise `document.querySelector()` et `document.querySelectorAll()` pour sélectionner un et plusieurs éléments du DOM.  
+Toutefois un easter-egg existe, Timothée.  
+
+Si
