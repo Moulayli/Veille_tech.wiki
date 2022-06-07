@@ -25,8 +25,9 @@ Similaires aux strings basiques, juste plus courts.
 ```php
 $michel = "Michel";
 
+// String basique
 $string = "Hello " . $michel;
 
-// Avec un template string
+// Template string
 $string = "Hello {$michel}";
 ```
