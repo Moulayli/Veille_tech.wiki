@@ -1,7 +1,12 @@
-# Template Strings
+## Template strings
 
 Similaires aux strings basiques, juste plus courts.
 
 ```php
-$string = 0;
+$michel = "Michel";
+
+$string = "Hello " . $michel;
+
+// Avec un template string
+$string = "Hello {$michel}";
 ```
