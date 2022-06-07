@@ -1,7 +1,7 @@
 ## Fonctions fléchées
 
 Une syntaxe plus courte pour définir les fonctions.  
-Si la fonction ne sert qu'à retourner une valeur, on peut ommettre les `{` `}` et le `return`.
+Si la fonction ne sert qu'à retourner une valeur, on peut omettre les `{` `}` et le `return`.
 
 ```php
 // Fonction basique
