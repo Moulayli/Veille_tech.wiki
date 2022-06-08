@@ -6,8 +6,8 @@ Attention, tous les navigateurs ne l'acceptent pas encore.
 
 ```css
 html {
-	scroll-behavior: auto; // Scroll instantané (valeur par défaut)
-	scroll-behavior: smooth; // Scroll doux
+	scroll-behavior: auto; /* Scroll instantané (valeur par défaut) */
+	scroll-behavior: smooth; /* Scroll doux */
 }
 ```
 
