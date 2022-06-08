@@ -1,7 +1,7 @@
 ## `scroll-behavior`
 
 Permet de définir le comportement de la page lors du scroll.  
-Pour que la propriété soit prise en compte, elle doit être mise dans l'élément `html`.  
+La propriété doit être mise dans l'élément `html` pour être prise en compte.  
 Attention, tous les navigateurs ne l'acceptent pas encore.  
 
 ```css
