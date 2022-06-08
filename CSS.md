@@ -11,4 +11,4 @@ html {
 }
 ```
 
-**Remarque :** cela ne change pas le comportement de la page lorsque l'utilisateur la fait défiler avec la molette, mais plutôt lors d'une animation JS avec un `scrollTop` ou d'un clic sur un `<a href="#">`.
+**Remarque :** cela ne change pas le comportement de la page lorsque l'utilisateur la fait défiler avec la molette, mais plutôt lors d'une animation JS avec un `scrollTop` ou d'un clic sur une ancre de la page.
