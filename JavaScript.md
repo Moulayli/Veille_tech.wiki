@@ -45,6 +45,23 @@ const pouet = (a, b) => {
 const pouet = (a, b) => a + b;
 ```
 
+## Parcourir un objet pouvant être `undefined`
+
+Si vous devez parcourir un objet en profondeur qui peut être `undefined` dans certains cas :
+
+```js
+pouet.pit.pat;
+```
+
+Vous pouvez rajouter des `?` derrière les propriétés posant problème.
+
+```js
+pouet?.pit?.pat;
+```
+
+Ceci permettra au script de continuer à tourner même si la propriété n'a pas pû être atteinte.  
+**Remarque :** pas besoin de `?` sur la dernière propriété car si son parent n'existe pas elle renverra tout de suite `undefined`.
+
 ## `requestAnimationFrame()`
 
 `window.requestAnimationFrame()` prend une fonction en paramètre et la rappelle au frame suivant. Indispensable pour créer des jeux web nécessitant d'être rendus chaque frame.  
