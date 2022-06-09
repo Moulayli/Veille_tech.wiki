@@ -13,8 +13,8 @@ On peut accéder au contenu d'un template en sélectionnant l'élément puis en 
 ```js
 const template = document.querySelector("template");
 
-// Deep-cloning du contenu
-const pouet = content.cloneNode(true);
+// Deep-cloning du paragraphe venant du template
+const pouet = template.content.querySelector("p").cloneNode(true);
 
 document.body.appendChild(pouet);
 ```
