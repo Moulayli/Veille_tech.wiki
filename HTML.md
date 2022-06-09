@@ -11,7 +11,7 @@ On peut accéder au contenu d'un template en sélectionnant l'élément puis en 
 ```
 
 ```js
-const template = document.querySelector("template);
+const template = document.querySelector("template");
 
 // Deep-cloning du contenu
 const pouet = content.cloneNode(true);
@@ -22,4 +22,5 @@ document.body.appendChild(pouet);
 ### Cas d'utilisation
 
 Généralement on utilise les templates lorsqu'on veut réutiliser un élément beaucoup de fois dans la page.  
-Par exemple, pour une page de résultats de recherche dans laquelle chaque résultat est un élément complexe. Ou l'élément contenant chaque message dans un chat en ligne.
+Par exemple, pour une page de résultats de recherche dans laquelle chaque résultat est un élément complexe.  
+Ou encore, pour stocker l'élément contenant chaque message dans un chat en ligne.
