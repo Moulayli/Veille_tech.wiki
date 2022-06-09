@@ -54,17 +54,18 @@ Remarque : `setInterval()` a le même fonctionnement mais est moins performante/
 ```js
 let loop = () => {
 		// Rappel de la fonction au frame suivant
+		requestAnimationFrame(loop);
 
-		now = performance.now() - elapsed;
-
-		if (now >= 1000) {
-			now = 0;
-			elapsed += now;
+		frames++;
+		if (frames >= 1000) {
+			frames = 0;
 			console.log("pouet");
 	},
-	elapsed = 0,
-	now;
+	frames = 0;
 ```
+
+Cet exemple loggera "pouet" tous les 1000 frames.  
+Attention, ici le framerate de l'écran n'est pas pris en compte. Les "pouet" seront affichés plus vite sur un 165Hz que sur un 60Hz car les frames du 165Hz mettront moins de temps à arriver.
 
 ## Sélection du DOM
 
