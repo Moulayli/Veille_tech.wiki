@@ -82,7 +82,7 @@ let loop = () => {
 ```
 
 Cet exemple loggera "pouet" tous les 1000 frames.  
-_Attention, ici le framerate de l'écran n'est pas pris en compte._ Les "pouet" seront affichés plus vite sur un 165Hz que sur un 60Hz car les frames du 165Hz mettront moins de temps à arriver.
+_Attention, ici le framerate de l'écran n'est pas pris en compte._ Les "pouet" seront affichés plus vite sur un 165Hz que sur un 60Hz car les frames du 165Hz arriveront plus rapidement.
 
 ## Sélection du DOM
 
