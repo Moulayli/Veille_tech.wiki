@@ -45,6 +45,27 @@ const pouet = (a, b) => {
 const pouet = (a, b) => a + b;
 ```
 
+## `requestAnimationFrame()`
+
+`window.requestAnimationFrame()` prend une fonction en paramètre et la rappelle au frame suivant.  
+Indispensable pour créer des jeux web nécessitant d'être rendus chaque frame.  
+Remarque : `setInterval()` a le même fonctionnement mais est moins performante/reliable.
+
+```js
+let loop = () => {
+		// Rappel de la fonction au frame suivant
+
+		now = performance.now() - elapsed;
+
+		if (now >= 1000) {
+			now = 0;
+			elapsed += now;
+			console.log("pouet");
+	},
+	elapsed = 0,
+	now;
+```
+
 ## Sélection du DOM
 
 `document.getElementById()`,  
