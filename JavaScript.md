@@ -28,7 +28,7 @@ console.log(pouet === window.pouet); // true
 ## Fonctions fléchées
 
 Une syntaxe plus courte pour définir des fonctions.
-Si la fonction ne sert qu'à retourner une valeur, on peut omettre les `{` `}` et le `return`;
+Si la fonction ne sert qu'à retourner une valeur, on peut omettre les `{` `}` et le `return`.
 
 ```js
 // Fonction basique
@@ -65,7 +65,7 @@ Ceci permettra au script de continuer à tourner même si la propriété n'a pas
 ## `requestAnimationFrame()`
 
 `window.requestAnimationFrame()` prend une fonction en paramètre et la rappelle au frame suivant. Indispensable pour créer des jeux web nécessitant d'être rendus chaque frame.  
-Elle peut être annulée avec `window.cancelAnimationFrame()`.
+Elle peut être annulée avec `window.cancelAnimationFrame()`.  
 **Remarque :** `setInterval()` peut faire l'affaire aussi mais est moins performante et se base sur des millisecondes alors que `requestAnimationFrame()` respecte le framerate configuré.
 
 ```js
@@ -82,7 +82,7 @@ let loop = () => {
 ```
 
 Cet exemple loggera "pouet" tous les 1000 frames.  
-Attention, ici le framerate de l'écran n'est pas pris en compte. Les "pouet" seront affichés plus vite sur un 165Hz que sur un 60Hz car les frames du 165Hz mettront moins de temps à arriver.
+_Attention, ici le framerate de l'écran n'est pas pris en compte._ Les "pouet" seront affichés plus vite sur un 165Hz que sur un 60Hz car les frames du 165Hz mettront moins de temps à arriver.
 
 ## Sélection du DOM
 
