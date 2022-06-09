@@ -47,9 +47,8 @@ const pouet = (a, b) => a + b;
 
 ## `requestAnimationFrame()`
 
-`window.requestAnimationFrame()` prend une fonction en paramètre et la rappelle au frame suivant.  
-Indispensable pour créer des jeux web nécessitant d'être rendus chaque frame.  
-Remarque : `setInterval()` a le même fonctionnement mais est moins performante/reliable.
+`window.requestAnimationFrame()` prend une fonction en paramètre et la rappelle au frame suivant. Indispensable pour créer des jeux web nécessitant d'être rendus chaque frame.  
+Remarque : `setInterval()` peut faire l'affaire aussi mais est moins performante et se base sur des millisecondes alors que `requestAnimationFrame()` respecte le framerate configuré.
 
 ```js
 let loop = () => {
