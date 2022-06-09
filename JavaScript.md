@@ -66,7 +66,7 @@ Ceci permettra au script de continuer à tourner même si la propriété n'a pas
 
 `window.requestAnimationFrame()` prend une fonction en paramètre et la rappelle au frame suivant. Indispensable pour créer des jeux web nécessitant d'être rendus chaque frame.  
 Elle peut être annulée avec `window.cancelAnimationFrame()`.  
-**Remarque :** `setInterval()` peut faire l'affaire aussi mais est moins performante et se base sur des millisecondes alors que `requestAnimationFrame()` respecte le framerate configuré.
+**Remarque :** `setInterval()` peut faire l'affaire aussi mais est moins performante et se base sur des millisecondes alors que `requestAnimationFrame()` respecte le framerate configuré dans l'OS.
 
 ```js
 let loop = () => {
