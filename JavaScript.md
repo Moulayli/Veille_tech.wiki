@@ -45,6 +45,27 @@ const pouet = (a, b) => {
 const pouet = (a, b) => a + b;
 ```
 
+## Import asynchrone de modules
+
+Vous n'êtes pas obligés d'importer des modules en début de script, vous pouvez aussi le faire pendant l'exécution d'un script avec la fonction `import`. Elle prend en paramètre un nom de fichier avec une syntaxe identique à celle des `import` basiques et retourne une Promise (elle doit donc être dans une fonction asynchrone).
+
+```js
+// Code random...
+
+const pouet = async () => {
+	const module = await import("./monfichierdefou.js");
+
+	// On éxécute la fonction pit() du module
+	module.pit();
+};
+
+pouet();
+
+// Code random...
+```
+
+**Remarque :** `import()` ne permet pas de sélectionner les parties dans le module comme avec `import from`. Elle retourne un objet avec tous les imports du fichier et nous utilisons celles qui nous intéressent.
+
 ## Parcourir un objet pouvant être `undefined`
 
 Si vous devez parcourir un objet en profondeur qui peut être `undefined` dans certains cas :
