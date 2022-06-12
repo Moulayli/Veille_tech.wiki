@@ -71,10 +71,10 @@ pouet();
 Vous pouvez modifier le titre de la page HTML sans avoir à sélectionner le `<title>` et à modifier son `textContent`.
 
 ```js
-document.title = "New title";
+document.title = "pouet";
 ```
 
-**Remarque :** si vous travaillez en local et que votre page n'a pas de titre prédéfini, vous verrez le chemin local de votre page à la place du titre. Mais vous ne pouvez pas récupérer ce chemin avec `document.title`. Oui, c'est dommage.
+**Remarque :** si vous travaillez en local et que votre page n'a pas de titre prédéfini, vous verrez le chemin de votre page à la place du titre. Mais vous ne pourrez pas récupérer ce chemin avec `document.title`. Oui, c'est dommage.
 
 ## Parcourir un objet pouvant être `undefined`
 
