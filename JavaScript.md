@@ -66,6 +66,16 @@ pouet();
 
 **Remarque :** `import()` ne permet pas de sélectionner les parties dans le module comme avec `import from`. Elle retourne un objet avec tous les imports du fichier et nous utilisons celles qui nous intéressent.
 
+## Modifier le titre de la page
+
+Vous pouvez modifier le titre de la page HTML sans avoir à sélectionner le `<title>` et à modifier son `textContent`.
+
+```js
+document.title = "New title";
+```
+
+**Remarque :** si vous travaillez en local et que votre page n'a pas de titre prédéfini, vous verrez le chemin local de votre page à la place du titre. Mais vous ne pouvez pas récupérer ce chemin avec `document.title`. Oui, c'est dommage.
+
 ## Parcourir un objet pouvant être `undefined`
 
 Si vous devez parcourir un objet en profondeur qui peut être `undefined` dans certains cas :
